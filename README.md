@@ -1,2 +1,3 @@
 # project
-first git repository
+First git repository.
+By_Khushi
